@@ -1,0 +1,60 @@
+{
+  "guilds": {
+    "1510077516453253201": {
+      "prefix": "mk!",
+      "commands": {
+        "deleteAfterUse": true
+      },
+      "logs": {
+        "enabled": false
+      },
+      "security": {
+        "antiFlood": {
+          "enabled": false,
+          "maxMessages": 6,
+          "windowMs": 7000,
+          "timeoutMs": 300000
+        },
+        "antiRaid": {
+          "enabled": false,
+          "joinLimit": 6,
+          "windowMs": 30000,
+          "action": "alert"
+        }
+      },
+      "counters": {},
+      "welcome": {
+        "enabled": false,
+        "message": "Bem-vindo(a) {user} ao {server}. Agora somos {members} membros."
+      },
+      "verification": {
+        "enabled": false
+      },
+      "automod": {
+        "enabled": false,
+        "blockInvites": true,
+        "blockLinks": false,
+        "maxMentions": 6,
+        "bannedWords": [],
+        "capsPercent": 75,
+        "minCapsLength": 18
+      },
+      "moderation": {
+        "warnings": {}
+      },
+      "tickets": {
+        "open": {}
+      },
+      "instagram": {
+        "profiles": {}
+      },
+      "shop": {
+        "products": [],
+        "orders": []
+      },
+      "afk": {
+        "users": {}
+      }
+    }
+  }
+}
